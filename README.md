@@ -11,7 +11,15 @@ npm run dev
 
 Then open [http://localhost:3000](http://localhost:3000).
 
+
 To build for production: `npm run build` then `npm start`.
+
+
+<img width="1512" height="857" alt="Screenshot 2026-08-31 at 1 38 12 PM" src="https://github.com/user-attachments/assets/54cd9cb8-41d0-4626-bf1a-d27b9a9e2919" />
+<img width="1512" height="857" alt="Screenshot 2026-08-31 at 1 38 04 PM" src="https://github.com/user-attachments/assets/9713c67c-afc6-4ca8-9889-51fe20a44af9" />
+<img width="1512" height="857" alt="Screenshot 2026-08-31 at 1 36 44 PM" src="https://github.com/user-attachments/assets/c8c7aee4-0ed4-478c-b944-2f53c35e5fd2" />
+
+
 
 ## Thought process & trade-offs
 
