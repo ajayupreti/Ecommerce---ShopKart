@@ -1,0 +1,65 @@
+.claude/launch.json
+  40f1fa66be473458 1-11
+app/products/[id]/page.js
+  40f1fa66be473458 1-41,43-78
+app/error.js
+  40f1fa66be473458 1-21
+next.config.mjs
+  40f1fa66be473458 3-9
+app/layout.js
+  40f1fa66be473458 3-5,18-19,22-24,29,32-35,37-41
+app/template.js
+  40f1fa66be473458 1-5
+app/cart/page.js
+  40f1fa66be473458 1-107
+components/ProductCardSkeleton.js
+  40f1fa66be473458 1-15
+components/InfiniteProducts.js
+  40f1fa66be473458 1-72
+app/products/[id]/loading.js
+  40f1fa66be473458 1-23
+components/Header.js
+  40f1fa66be473458 1-61
+components/GoToCartLink.js
+  40f1fa66be473458 1-22
+app/page.js
+  40f1fa66be473458 1-2,4-15,18-31
+components/AddToCartButton.js
+  40f1fa66be473458 1-66
+README.md
+  40f1fa66be473458 1,3,5,8,12-14,16-38
+app/globals.css
+  40f1fa66be473458 4-28,30-31,37-42,50-55,57-113
+app/loading.js
+  40f1fa66be473458 1-17
+components/ThemeToggle.js
+  40f1fa66be473458 1-86
+components/ProductCard.js
+  40f1fa66be473458 1-63
+app/products/[id]/not-found.js
+  40f1fa66be473458 1-12
+context/CartContext.js
+  40f1fa66be473458 1-128
+components/Footer.js
+  40f1fa66be473458 1-17
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.1.8",
+  "base_commit_sha": "9dbf546826c94176ef9384a00a7dc0630712648c",
+  "prompts": {
+    "40f1fa66be473458": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "40c9098b-6cea-4011-a564-f0b3b19ef162",
+        "model": "claude-opus-4-8"
+      },
+      "human_author": "ajayupreti <ajayupreti20194@gmail.com>",
+      "messages": [],
+      "total_additions": 1395,
+      "total_deletions": 442,
+      "accepted_lines": 1056,
+      "overriden_lines": 1
+    }
+  }
+}
